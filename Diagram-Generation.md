@@ -1,5 +1,3 @@
-# Diagram Generation
-
 ```mermaid
 flowchart TB
     A[Big directory \n of JSON files] -->|aggregate files| B{{data loading \n process}}
