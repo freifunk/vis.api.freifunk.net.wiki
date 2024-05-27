@@ -1,5 +1,4 @@
 # Diagram Generation
-![](http://i.imgur.com/kEWS4Ft.png)
 
 ```mermaid
 flowchart TB
@@ -10,3 +9,6 @@ flowchart TB
     D --> |returns \n data| E[Web server \n with d3.js]
     E --> |queries| D
 ```
+
+<!-- previous diagram, do not delete
+![](http://i.imgur.com/kEWS4Ft.png) --/>
