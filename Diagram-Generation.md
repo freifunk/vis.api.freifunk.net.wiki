@@ -1,7 +1,7 @@
 ```mermaid
 flowchart TB
     A[Big directory \n of JSON files] -->|aggregate files| B{{data loading \n process}}
-    B -->|write to database| C[MariaDB \n SQL database]
+    B -->|write to database| C[MongoDB \n database]
     C -->|returns \n data| D[GraphQL server]
     D -->|resolves \n request| C
     D --> |returns \n data| E[Web server \n with d3.js]
