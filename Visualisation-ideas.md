@@ -1,0 +1,1 @@
+* Hours of the day with most nodes online ([#12](https://github.com/freifunk/vis.api.freifunk.net/issues/12))
