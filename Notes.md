@@ -1,11 +1,5 @@
 Page to keep track of small stuff without cluttering issue threads.
 
-# Libraries for interfacing with databases
-
-## MySQL / MariaDB
-
-Rust: https://github.com/blackbeam/rust-mysql-simple
-
 ## MongoDB
 
 
