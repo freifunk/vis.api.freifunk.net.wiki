@@ -17,5 +17,5 @@ Beyond a certain point, some of these files are compressed. Deal with this later
 The ordering of these things is [important](https://stackoverflow.com/questions/70574880/unable-to-install-express-graphql).
 
 ```sh
-npm install express express-graphql graphql --save
+npm install express express-graphql graphql mongodb --save
 ```
